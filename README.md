@@ -6,7 +6,7 @@
 
 Hey there 👋, 
 
-I'm a Computational Sciences in Engineering student based in New Delhi, India. Coming from a background in Mechanical and Automation Engineering, I have shifted my focus toward the intersection of physics-based simulations and artificial intelligence. 
+I'm a Computational Sciences in Engineering student based in Braunschweig, Germany. Coming from a background in Mechanical and Automation Engineering, I have shifted my focus toward the intersection of physics-based simulations and artificial intelligence. 
 
 Currently, I am heavily invested in bridging the gap between traditional mechanics and modern computing. My primary research and project focus is on using **Machine Learning** to build **surrogate models**, with the ultimate goal of replacing or accelerating computationally expensive, traditional Finite Element Method (FEM) techniques.
 
